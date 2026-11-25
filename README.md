@@ -1,5 +1,7 @@
 # Entry MCP Server
 
+[![Entry MCP connector](https://glama.ai/mcp/connectors/fyi.entry/entry/badges/score.svg)](https://glama.ai/mcp/connectors/fyi.entry/entry)
+
 Connect your AI assistant to [Entry](https://entry.fyi), your personal page and your writing. The assistant can read your profile and drafts, write and edit drafts, propose profile changes and ask you to publish. **You approve every public change in Entry.**
 
 ```
