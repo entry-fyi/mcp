@@ -1,6 +1,8 @@
 # Entry MCP Server
 
 [![Entry MCP connector](https://glama.ai/mcp/connectors/fyi.entry/entry/badges/score.svg)](https://glama.ai/mcp/connectors/fyi.entry/entry)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-entry-fyi-mcp-00a49450/badge.svg)](https://www.tensorblock.co/mcp/servers/github-entry-fyi-mcp-00a49450)
+
 
 Connect your AI assistant to [Entry](https://entry.fyi), your personal page and your writing. The assistant can read your profile and drafts, write and edit drafts, propose profile changes and ask you to publish. **You approve every public change in Entry.**
 
